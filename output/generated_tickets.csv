@@ -1,0 +1,21 @@
+source_id,title,category,priority,confidence,status,source_type
+R001,App crashes when I open it after update,Bug,Critical,0.9,Open,App Review
+R002,Amazing app works perfectly,Praise,Low,0.88,Open,App Review
+R003,Please add dark mode feature,Feature Request,Medium,0.85,Open,App Review
+R004,Login not working after latest update,Bug,Critical,0.9,Open,App Review
+R005,Very useful app but loading is slow sometimes,Complaint,Low,0.75,Open,App Review
+R006,Data is not syncing between devices,Complaint,Low,0.75,Open,App Review
+R007,Love the UI and new features,Feature Request,Medium,0.85,Open,App Review
+R008,Too expensive compared to other apps,Complaint,Low,0.75,Open,App Review
+R009,Please add offline mode support,Feature Request,Medium,0.85,Open,App Review
+R010,App freezes on startup on iPhone 13,Complaint,Low,0.75,Open,App Review
+R011,Good app overall but notifications are delayed,Complaint,Low,0.75,Open,App Review
+R012,Best productivity app I have used so far,Complaint,Low,0.75,Open,App Review
+E001,Login Issue - Unable to login after update on Android 13,Bug,Critical,0.9,Open,Support Email
+E002,App Crash Report - The app crashes when clicking the sync bu,Bug,Critical,0.9,Open,Support Email
+E003,Feature Request - Please add export to PDF option,Feature Request,Medium,0.85,Open,Support Email
+E004,Payment Problem - Subscription payment failed but amount ded,Complaint,Low,0.75,Open,Support Email
+E005,Performance Issue - App becomes very slow when opening large,Complaint,Low,0.75,Open,Support Email
+E006,Praise - Great support team and fast response,Complaint,Low,0.75,Open,Support Email
+E007,Data Loss Issue - Lost all my saved data after reinstalling ,Complaint,Low,0.75,Open,Support Email
+E008,Suggestion - Would love to see calendar integration,Praise,Low,0.88,Open,Support Email

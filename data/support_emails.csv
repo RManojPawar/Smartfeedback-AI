@@ -1,0 +1,9 @@
+email_id,subject,body,sender_email,timestamp,priority
+E001,Login Issue,Unable to login after update on Android 13,user1@gmail.com,2024-03-01,
+E002,App Crash Report,The app crashes when clicking the sync button on iOS,user2@gmail.com,2024-03-02,High
+E003,Feature Request,Please add export to PDF option,user3@gmail.com,2024-03-03,Medium
+E004,Payment Problem,Subscription payment failed but amount deducted,user4@gmail.com,2024-03-04,High
+E005,Performance Issue,App becomes very slow when opening large files,user5@gmail.com,2024-03-05,
+E006,Praise,Great support team and fast response,user6@gmail.com,2024-03-06,Low
+E007,Data Loss Issue,Lost all my saved data after reinstalling app,user7@gmail.com,2024-03-07,Critical
+E008,Suggestion,Would love to see calendar integration,user8@gmail.com,2024-03-08,Medium

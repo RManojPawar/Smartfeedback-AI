@@ -1,0 +1,13 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+R001,Google Play,1,App crashes when I open it after update,John,2024-03-01,3.0.1
+R002,App Store,5,Amazing app works perfectly,Sarah,2024-03-02,3.0.1
+R003,Google Play,3,Please add dark mode feature,Anil,2024-03-03,2.9.0
+R004,App Store,2,Login not working after latest update,Rahul,2024-03-04,3.0.1
+R005,Google Play,4,Very useful app but loading is slow sometimes,Meena,2024-03-05,3.0.0
+R006,App Store,1,Data is not syncing between devices,Karthik,2024-03-06,3.0.1
+R007,Google Play,5,Love the UI and new features,Priya,2024-03-07,3.0.1
+R008,App Store,2,Too expensive compared to other apps,Arjun,2024-03-08,2.8.9
+R009,Google Play,3,Please add offline mode support,Sneha,2024-03-09,3.0.1
+R010,App Store,1,App freezes on startup on iPhone 13,Vikram,2024-03-10,3.0.1
+R011,Google Play,4,Good app overall but notifications are delayed,Amit,2024-03-11,3.0.0
+R012,App Store,5,Best productivity app I have used so far,Nisha,2024-03-12,3.0.1
