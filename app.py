@@ -4,10 +4,10 @@ import time
 
 st.set_page_config(page_title="AI Feedback System", layout="wide")
 
-st.title("🤖 Intelligent User Feedback Dashboard")
+st.title("Intelligent User Feedback Dashboard")
 
 # Tabs (animated navigation)
-tab1, tab2, tab3 = st.tabs(["📊 Dashboard", "🎫 Tickets", "📈 Analytics"])
+tab1, tab2, tab3 = st.tabs([" Dashboard", "Tickets", "Analytics"])
 
 # Loading animation
 with st.spinner("Loading AI-generated tickets..."):
@@ -16,13 +16,13 @@ with st.spinner("Loading AI-generated tickets..."):
 
 with tab1:
     st.subheader("System Overview")
-    st.success("AI pipeline executed successfully ✅")
+    st.success("AI pipeline executed successfully")
 
 with tab2:
     st.subheader("Generated Tickets")
     st.dataframe(tickets)
 
-    with st.expander("ℹ️ What does this mean?"):
+    with st.expander("What does this mean?"):
         st.write("Tickets are automatically created by AI based on user feedback.")
 
 with tab3:
